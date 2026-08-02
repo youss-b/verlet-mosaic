@@ -1,0 +1,9 @@
+build/
+frames/
+output/*.csv
+
+.cache/
+.idea/
+.vs/
+.vscode/
+.DS_Store
