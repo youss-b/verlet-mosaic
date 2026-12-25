@@ -33,8 +33,8 @@ class Solver {
 
     float theta = arc * randf();
     float r = std::sqrt(randf());
-    auto& new_obj = add({r * cos(-theta) * conf::bounding_radius,
-                         r * sin(-theta) * conf::bounding_radius},
+    auto& new_obj = add({r * std::cos(-theta) * conf::bounding_radius,
+                         r * std::sin(-theta) * conf::bounding_radius},
                         conf::radius);
     new_obj.setVelocity(conf::initial_velocity, sub_dt_);
   }
