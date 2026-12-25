@@ -4,8 +4,8 @@ project(VerletMosaic LANGUAGES CXX)
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 
 # SFML is fetched and built from source, so the only prerequisites are CMake, a
-# C++20 compiler, and (on Linux) the X11/OpenGL dev packages listed in the CI
-# workflow. The first configure takes a few minutes; later ones are cached.
+# C++20 compiler, and (on Linux) the system packages listed in the README. The
+# first configure takes a few minutes; later ones are cached.
 include(FetchContent)
 FetchContent_Declare(SFML
     GIT_REPOSITORY https://github.com/SFML/SFML.git

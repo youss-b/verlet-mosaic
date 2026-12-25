@@ -19,8 +19,13 @@ cmake --build build
 ./build/bin/main
 ```
 
-On Linux you will also need the usual X11/OpenGL development packages — see
-`.github/workflows/ci.yml` for the exact list.
+On Linux, SFML also needs some system packages. On Ubuntu or Debian:
+
+```sh
+sudo apt update
+sudo apt install libxrandr-dev libxcursor-dev libxi-dev libudev-dev \
+    libfreetype-dev libflac-dev libvorbis-dev libgl1-mesa-dev libegl1-mesa-dev
+```
 
 Out of the box this runs the plain simulation, full screen: blank discs falling
 into a circle. `Space` restarts, `Escape` quits.
